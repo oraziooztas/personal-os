@@ -1,0 +1,14 @@
+[
+  {
+    "name": "second-brain-link",
+    "triggers": ["link", "article", "video", "notes", "cross-reference", "vault"]
+  },
+  {
+    "name": "paper-reader",
+    "triggers": ["paper", "arxiv", "read", "summary", "research"]
+  },
+  {
+    "name": "experiment-log",
+    "triggers": ["experiment", "eval", "run", "results", "track", "metric"]
+  }
+]

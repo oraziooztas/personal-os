@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+.next/
+dist/
+
+# Local / private
+*.local
+.env
+.env.*
+secrets/
+private/
+
+# Temp
+*.tmp
+.cache/
